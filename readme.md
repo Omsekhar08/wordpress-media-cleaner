@@ -1,11 +1,6 @@
 # Media Cleaner for WordPress
 
 
-
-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
-
-
-
 Teasted Upto :6.8
 A WordPress plugin to help clean up your media library by identifying and removing unused media files.
 
