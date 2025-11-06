@@ -1,0 +1,7 @@
+#mcleaner-progress { position: relative; background:#f3f3f3; height:24px; margin:10px 0; border:1px solid #ddd; }
+#mcleaner-progress .bar { position:absolute; left:0; top:0; bottom:0; width:0; background:#46b450; transition: width .3s; }
+#mcleaner-progress .text { position:absolute; left:10px; top:2px; font-weight:600; }
+.status.used { color:#008a00; }
+.status.unused { color:#cc0000; }
+#mcleaner-modal { position:fixed; left:0; top:0; right:0; bottom:0; background:rgba(0,0,0,.5); z-index:100000; }
+.mcleaner-modal-content { background:#fff; width:640px; max-width:90%;  margin:10% auto; padding:15px; }
